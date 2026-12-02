@@ -4,4 +4,7 @@
     <option name="sdkName" value="uv (ghp-website)" />
   </component>
   <component name="ProjectRootManager" version="2" project-jdk-name="uv (ghp-website)" project-jdk-type="Python SDK" />
+  <component name="PythonCompatibilityInspectionAdvertiser">
+    <option name="version" value="3" />
+  </component>
 </project>
